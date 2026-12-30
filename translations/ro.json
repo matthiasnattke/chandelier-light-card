@@ -1,0 +1,15 @@
+{
+  "Light group": "Grup de lumini",
+  "Bulbs, in the order around the lamp": "Becuri, în ordinea din jurul lustrei",
+  "Name": "Nume",
+  "Show the lamp as a picture": "Arată lustra ca imagine",
+  "Slider for the colour temperature": "Glisor pentru temperatura culorii",
+  "Off at the wall switch": "Oprit de la întrerupătorul de perete",
+  "{0} off at the wall switch": "{0} oprite de la întrerupătorul de perete",
+  "{0} of {1}": "{0} din {1}",
+  "All bulbs": "Toate becurile",
+  "Tap a bulb to control it on its own": "Atingeți un bec pentru a-l controla separat",
+  "Brightness": "Luminozitate",
+  "Colour temperature": "Temperatura culorii",
+  "not available": "indisponibil"
+}

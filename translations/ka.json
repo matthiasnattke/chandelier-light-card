@@ -1,0 +1,15 @@
+{
+  "Light group": "განათების ჯგუფი",
+  "Bulbs, in the order around the lamp": "ნათურები ჭაღის გარშემო თანმიმდევრობით",
+  "Name": "სახელი",
+  "Show the lamp as a picture": "ჭაღის სურათად ჩვენება",
+  "Slider for the colour temperature": "ფერის ტემპერატურის სლაიდერი",
+  "Off at the wall switch": "გამორთულია კედლის ჩამრთველით",
+  "{0} off at the wall switch": "{0} გამორთულია კედლის ჩამრთველით",
+  "{0} of {1}": "{0} / {1}",
+  "All bulbs": "ყველა ნათურა",
+  "Tap a bulb to control it on its own": "შეეხეთ ნათურას ცალკე სამართავად",
+  "Brightness": "სიკაშკაშე",
+  "Colour temperature": "ფერის ტემპერატურა",
+  "not available": "მიუწვდომელია"
+}

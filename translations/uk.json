@@ -1,0 +1,15 @@
+{
+  "Light group": "Група світла",
+  "Bulbs, in the order around the lamp": "Лампи по порядку навколо люстри",
+  "Name": "Назва",
+  "Show the lamp as a picture": "Показувати люстру малюнком",
+  "Slider for the colour temperature": "Повзунок колірної температури",
+  "Off at the wall switch": "Вимкнено настінним вимикачем",
+  "{0} off at the wall switch": "{0} вимкнено настінним вимикачем",
+  "{0} of {1}": "{0} з {1}",
+  "All bulbs": "Усі лампи",
+  "Tap a bulb to control it on its own": "Торкніться лампи, щоб керувати нею окремо",
+  "Brightness": "Яскравість",
+  "Colour temperature": "Колірна температура",
+  "not available": "недоступний"
+}

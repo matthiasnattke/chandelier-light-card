@@ -1,0 +1,15 @@
+{
+  "Light group": "Grupo de luces",
+  "Bulbs, in the order around the lamp": "Bombillas, en el orden alrededor de la lámpara",
+  "Name": "Nombre",
+  "Show the lamp as a picture": "Mostrar la lámpara como imagen",
+  "Slider for the colour temperature": "Control deslizante de la temperatura de color",
+  "Off at the wall switch": "Apagado en el interruptor de pared",
+  "{0} off at the wall switch": "{0} apagadas en el interruptor de pared",
+  "{0} of {1}": "{0} de {1}",
+  "All bulbs": "Todas las bombillas",
+  "Tap a bulb to control it on its own": "Toca una bombilla para controlarla por separado",
+  "Brightness": "Brillo",
+  "Colour temperature": "Temperatura de color",
+  "not available": "no disponible"
+}

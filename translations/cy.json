@@ -1,0 +1,15 @@
+{
+  "Light group": "Grŵp goleuadau",
+  "Bulbs, in the order around the lamp": "Bylbiau, yn eu trefn o amgylch y lamp",
+  "Name": "Enw",
+  "Show the lamp as a picture": "Dangos y lamp fel llun",
+  "Slider for the colour temperature": "Llithrydd tymheredd lliw",
+  "Off at the wall switch": "I ffwrdd wrth switsh y wal",
+  "{0} off at the wall switch": "{0} i ffwrdd wrth switsh y wal",
+  "{0} of {1}": "{0} o {1}",
+  "All bulbs": "Pob bwlb",
+  "Tap a bulb to control it on its own": "Tapiwch fwlb i’w reoli ar ei ben ei hun",
+  "Brightness": "Disgleirdeb",
+  "Colour temperature": "Tymheredd lliw",
+  "not available": "ddim ar gael"
+}

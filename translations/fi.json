@@ -1,0 +1,15 @@
+{
+  "Light group": "Valoryhmä",
+  "Bulbs, in the order around the lamp": "Lamput järjestyksessä valaisimen ympäri",
+  "Name": "Nimi",
+  "Show the lamp as a picture": "Näytä valaisin kuvana",
+  "Slider for the colour temperature": "Värilämpötilan liukusäädin",
+  "Off at the wall switch": "Pois seinäkytkimestä",
+  "{0} off at the wall switch": "{0} pois seinäkytkimestä",
+  "{0} of {1}": "{0}/{1}",
+  "All bulbs": "Kaikki lamput",
+  "Tap a bulb to control it on its own": "Napauta lamppua ohjataksesi sitä erikseen",
+  "Brightness": "Kirkkaus",
+  "Colour temperature": "Värilämpötila",
+  "not available": "ei käytettävissä"
+}

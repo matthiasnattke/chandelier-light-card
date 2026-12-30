@@ -1,0 +1,15 @@
+{
+  "Light group": "লাইট গ্রুপ",
+  "Bulbs, in the order around the lamp": "বাল্ব, ঝাড়বাতির চারপাশের ক্রমে",
+  "Name": "নাম",
+  "Show the lamp as a picture": "বাতিটি ছবি হিসেবে দেখান",
+  "Slider for the colour temperature": "রঙের তাপমাত্রার স্লাইডার",
+  "Off at the wall switch": "দেয়ালের সুইচে বন্ধ",
+  "{0} off at the wall switch": "{0}টি দেয়ালের সুইচে বন্ধ",
+  "{0} of {1}": "{1}টির মধ্যে {0}টি",
+  "All bulbs": "সব বাল্ব",
+  "Tap a bulb to control it on its own": "আলাদাভাবে নিয়ন্ত্রণ করতে একটি বাল্বে ট্যাপ করুন",
+  "Brightness": "উজ্জ্বলতা",
+  "Colour temperature": "রঙের তাপমাত্রা",
+  "not available": "পাওয়া যাচ্ছে না"
+}

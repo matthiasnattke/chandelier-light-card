@@ -1,0 +1,15 @@
+{
+  "Light group": "விளக்குக் குழு",
+  "Bulbs, in the order around the lamp": "பல்புகள், விளக்கைச் சுற்றியுள்ள வரிசையில்",
+  "Name": "பெயர்",
+  "Show the lamp as a picture": "விளக்கைப் படமாகக் காட்டு",
+  "Slider for the colour temperature": "வண்ண வெப்பநிலைக்கான நகர்த்தி",
+  "Off at the wall switch": "சுவர் சுவிட்சில் அணைக்கப்பட்டது",
+  "{0} off at the wall switch": "{0} சுவர் சுவிட்சில் அணைக்கப்பட்டது",
+  "{0} of {1}": "{1}-இல் {0}",
+  "All bulbs": "எல்லா பல்புகளும்",
+  "Tap a bulb to control it on its own": "தனியாகக் கட்டுப்படுத்த ஒரு பல்பைத் தட்டவும்",
+  "Brightness": "ஒளிர்வு",
+  "Colour temperature": "வண்ண வெப்பநிலை",
+  "not available": "கிடைக்கவில்லை"
+}

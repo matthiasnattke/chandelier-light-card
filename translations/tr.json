@@ -1,0 +1,15 @@
+{
+  "Light group": "Işık grubu",
+  "Bulbs, in the order around the lamp": "Ampuller, avizenin çevresindeki sırayla",
+  "Name": "Ad",
+  "Show the lamp as a picture": "Avizeyi resim olarak göster",
+  "Slider for the colour temperature": "Renk sıcaklığı kaydırıcısı",
+  "Off at the wall switch": "Duvar anahtarından kapalı",
+  "{0} off at the wall switch": "{0} tanesi duvar anahtarından kapalı",
+  "{0} of {1}": "{0}/{1}",
+  "All bulbs": "Tüm ampuller",
+  "Tap a bulb to control it on its own": "Tek başına kontrol etmek için bir ampule dokunun",
+  "Brightness": "Parlaklık",
+  "Colour temperature": "Renk sıcaklığı",
+  "not available": "kullanılamıyor"
+}

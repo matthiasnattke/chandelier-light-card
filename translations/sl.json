@@ -1,0 +1,15 @@
+{
+  "Light group": "Skupina luči",
+  "Bulbs, in the order around the lamp": "Žarnice, po vrsti okoli lestenca",
+  "Name": "Ime",
+  "Show the lamp as a picture": "Prikaži lestenec kot sliko",
+  "Slider for the colour temperature": "Drsnik za barvno temperaturo",
+  "Off at the wall switch": "Izklopljeno na stenskem stikalu",
+  "{0} off at the wall switch": "{0} izklopljenih na stenskem stikalu",
+  "{0} of {1}": "{0} od {1}",
+  "All bulbs": "Vse žarnice",
+  "Tap a bulb to control it on its own": "Tapnite žarnico, da jo upravljate posebej",
+  "Brightness": "Svetlost",
+  "Colour temperature": "Barvna temperatura",
+  "not available": "ni na voljo"
+}

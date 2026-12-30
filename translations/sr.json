@@ -1,0 +1,15 @@
+{
+  "Light group": "Група светала",
+  "Bulbs, in the order around the lamp": "Сијалице, редом око лустера",
+  "Name": "Назив",
+  "Show the lamp as a picture": "Прикажи лустер као слику",
+  "Slider for the colour temperature": "Клизач за температуру боје",
+  "Off at the wall switch": "Искључено на зидном прекидачу",
+  "{0} off at the wall switch": "{0} искључено на зидном прекидачу",
+  "{0} of {1}": "{0} од {1}",
+  "All bulbs": "Све сијалице",
+  "Tap a bulb to control it on its own": "Додирните сијалицу да њоме управљате засебно",
+  "Brightness": "Осветљеност",
+  "Colour temperature": "Температура боје",
+  "not available": "није доступно"
+}

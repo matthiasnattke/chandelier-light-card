@@ -1,0 +1,15 @@
+{
+  "Light group": "Группа света",
+  "Bulbs, in the order around the lamp": "Лампы по порядку вокруг люстры",
+  "Name": "Название",
+  "Show the lamp as a picture": "Показывать люстру картинкой",
+  "Slider for the colour temperature": "Ползунок цветовой температуры",
+  "Off at the wall switch": "Выключено настенным выключателем",
+  "{0} off at the wall switch": "{0} выключено настенным выключателем",
+  "{0} of {1}": "{0} из {1}",
+  "All bulbs": "Все лампы",
+  "Tap a bulb to control it on its own": "Нажмите на лампу, чтобы управлять ею отдельно",
+  "Brightness": "Яркость",
+  "Colour temperature": "Цветовая температура",
+  "not available": "недоступен"
+}

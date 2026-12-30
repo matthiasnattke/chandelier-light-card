@@ -1,0 +1,15 @@
+{
+  "Light group": "Lámpacsoport",
+  "Bulbs, in the order around the lamp": "Izzók a csillár körüli sorrendben",
+  "Name": "Név",
+  "Show the lamp as a picture": "A csillár megjelenítése képként",
+  "Slider for the colour temperature": "Csúszka a színhőmérséklethez",
+  "Off at the wall switch": "A fali kapcsolónál kikapcsolva",
+  "{0} off at the wall switch": "{0} a fali kapcsolónál kikapcsolva",
+  "{0} of {1}": "{0} / {1}",
+  "All bulbs": "Minden izzó",
+  "Tap a bulb to control it on its own": "Koppintson egy izzóra a külön vezérléshez",
+  "Brightness": "Fényerő",
+  "Colour temperature": "Színhőmérséklet",
+  "not available": "nem érhető el"
+}

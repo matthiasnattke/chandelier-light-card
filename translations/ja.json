@@ -1,0 +1,15 @@
+{
+  "Light group": "照明グループ",
+  "Bulbs, in the order around the lamp": "電球(照明を囲む順番)",
+  "Name": "名前",
+  "Show the lamp as a picture": "照明を絵で表示する",
+  "Slider for the colour temperature": "色温度のスライダー",
+  "Off at the wall switch": "壁スイッチでオフ",
+  "{0} off at the wall switch": "{0}個が壁スイッチでオフ",
+  "{0} of {1}": "{0}/{1}",
+  "All bulbs": "すべての電球",
+  "Tap a bulb to control it on its own": "電球をタップすると個別に操作できます",
+  "Brightness": "明るさ",
+  "Colour temperature": "色温度",
+  "not available": "利用できません"
+}

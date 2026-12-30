@@ -1,0 +1,15 @@
+{
+  "Light group": "Lysgruppe",
+  "Bulbs, in the order around the lamp": "Pærer i rækkefølge rundt om lampen",
+  "Name": "Navn",
+  "Show the lamp as a picture": "Vis lampen som billede",
+  "Slider for the colour temperature": "Skyder til farvetemperatur",
+  "Off at the wall switch": "Slukket på vægkontakten",
+  "{0} off at the wall switch": "{0} slukket på vægkontakten",
+  "{0} of {1}": "{0} af {1}",
+  "All bulbs": "Alle pærer",
+  "Tap a bulb to control it on its own": "Tryk på en pære for at styre den alene",
+  "Brightness": "Lysstyrke",
+  "Colour temperature": "Farvetemperatur",
+  "not available": "ikke tilgængelig"
+}

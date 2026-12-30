@@ -1,0 +1,15 @@
+{
+  "Light group": "ലൈറ്റ് ഗ്രൂപ്പ്",
+  "Bulbs, in the order around the lamp": "ബൾബുകൾ, വിളക്കിന് ചുറ്റുമുള്ള ക്രമത്തിൽ",
+  "Name": "പേര്",
+  "Show the lamp as a picture": "വിളക്ക് ചിത്രമായി കാണിക്കുക",
+  "Slider for the colour temperature": "നിറ താപനിലയ്ക്കുള്ള സ്ലൈഡർ",
+  "Off at the wall switch": "ചുമർ സ്വിച്ചിൽ ഓഫ്",
+  "{0} off at the wall switch": "{0} എണ്ണം ചുമർ സ്വിച്ചിൽ ഓഫ്",
+  "{0} of {1}": "{1}-ൽ {0}",
+  "All bulbs": "എല്ലാ ബൾബുകളും",
+  "Tap a bulb to control it on its own": "ഒരു ബൾബ് മാത്രം നിയന്ത്രിക്കാൻ അതിൽ ടാപ്പ് ചെയ്യുക",
+  "Brightness": "തെളിച്ചം",
+  "Colour temperature": "നിറ താപനില",
+  "not available": "ലഭ്യമല്ല"
+}

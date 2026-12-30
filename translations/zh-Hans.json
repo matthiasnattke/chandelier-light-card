@@ -1,0 +1,15 @@
+{
+  "Light group": "灯组",
+  "Bulbs, in the order around the lamp": "灯泡(按灯具周围的顺序)",
+  "Name": "名称",
+  "Show the lamp as a picture": "以图片显示灯具",
+  "Slider for the colour temperature": "色温滑块",
+  "Off at the wall switch": "已在墙壁开关处关闭",
+  "{0} off at the wall switch": "{0} 个在墙壁开关处关闭",
+  "{0} of {1}": "{0}/{1}",
+  "All bulbs": "所有灯泡",
+  "Tap a bulb to control it on its own": "点按某个灯泡可单独控制",
+  "Brightness": "亮度",
+  "Colour temperature": "色温",
+  "not available": "不可用"
+}

@@ -1,0 +1,15 @@
+{
+  "Light group": "Skupina svetiel",
+  "Bulbs, in the order around the lamp": "Žiarovky v poradí okolo lustra",
+  "Name": "Názov",
+  "Show the lamp as a picture": "Zobraziť luster ako obrázok",
+  "Slider for the colour temperature": "Posuvník teploty farieb",
+  "Off at the wall switch": "Vypnuté vypínačom na stene",
+  "{0} off at the wall switch": "{0} vypnuté vypínačom na stene",
+  "{0} of {1}": "{0} z {1}",
+  "All bulbs": "Všetky žiarovky",
+  "Tap a bulb to control it on its own": "Ťuknutím na žiarovku ju ovládate samostatne",
+  "Brightness": "Jas",
+  "Colour temperature": "Teplota farieb",
+  "not available": "nedostupný"
+}

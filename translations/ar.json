@@ -1,0 +1,15 @@
+{
+  "Light group": "مجموعة الإضاءة",
+  "Bulbs, in the order around the lamp": "المصابيح بالترتيب حول الثريا",
+  "Name": "الاسم",
+  "Show the lamp as a picture": "عرض الثريا كصورة",
+  "Slider for the colour temperature": "شريط تمرير لحرارة اللون",
+  "Off at the wall switch": "مطفأ من مفتاح الحائط",
+  "{0} off at the wall switch": "{0} مطفأة من مفتاح الحائط",
+  "{0} of {1}": "{0} من {1}",
+  "All bulbs": "كل المصابيح",
+  "Tap a bulb to control it on its own": "انقر على مصباح للتحكم به وحده",
+  "Brightness": "السطوع",
+  "Colour temperature": "حرارة اللون",
+  "not available": "غير متاح"
+}

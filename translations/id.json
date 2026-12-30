@@ -1,0 +1,15 @@
+{
+  "Light group": "Grup lampu",
+  "Bulbs, in the order around the lamp": "Bohlam, sesuai urutan di sekeliling lampu",
+  "Name": "Nama",
+  "Show the lamp as a picture": "Tampilkan lampu sebagai gambar",
+  "Slider for the colour temperature": "Penggeser suhu warna",
+  "Off at the wall switch": "Mati di sakelar dinding",
+  "{0} off at the wall switch": "{0} mati di sakelar dinding",
+  "{0} of {1}": "{0} dari {1}",
+  "All bulbs": "Semua bohlam",
+  "Tap a bulb to control it on its own": "Ketuk bohlam untuk mengendalikannya sendiri",
+  "Brightness": "Kecerahan",
+  "Colour temperature": "Suhu warna",
+  "not available": "tidak tersedia"
+}

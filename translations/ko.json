@@ -1,0 +1,15 @@
+{
+  "Light group": "조명 그룹",
+  "Bulbs, in the order around the lamp": "전구(등 둘레 순서대로)",
+  "Name": "이름",
+  "Show the lamp as a picture": "조명을 그림으로 표시",
+  "Slider for the colour temperature": "색온도 슬라이더",
+  "Off at the wall switch": "벽 스위치에서 꺼짐",
+  "{0} off at the wall switch": "{0}개가 벽 스위치에서 꺼짐",
+  "{0} of {1}": "{1}개 중 {0}개",
+  "All bulbs": "모든 전구",
+  "Tap a bulb to control it on its own": "전구를 누르면 따로 조절할 수 있습니다",
+  "Brightness": "밝기",
+  "Colour temperature": "색온도",
+  "not available": "사용할 수 없음"
+}

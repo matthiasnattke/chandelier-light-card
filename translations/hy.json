@@ -1,0 +1,15 @@
+{
+  "Light group": "Լույսերի խումբ",
+  "Bulbs, in the order around the lamp": "Լամպերը՝ ջահի շուրջ հերթականությամբ",
+  "Name": "Անուն",
+  "Show the lamp as a picture": "Ցույց տալ ջահը որպես նկար",
+  "Slider for the colour temperature": "Գույնի ջերմաստիճանի սահիչ",
+  "Off at the wall switch": "Անջատված է պատի անջատիչից",
+  "{0} off at the wall switch": "{0}-ն անջատված է պատի անջատիչից",
+  "{0} of {1}": "{0} / {1}",
+  "All bulbs": "Բոլոր լամպերը",
+  "Tap a bulb to control it on its own": "Հպեք լամպին՝ այն առանձին կառավարելու համար",
+  "Brightness": "Պայծառություն",
+  "Colour temperature": "Գույնի ջերմաստիճան",
+  "not available": "հասանելի չէ"
+}

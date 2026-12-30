@@ -1,0 +1,15 @@
+{
+  "Light group": "קבוצת אורות",
+  "Bulbs, in the order around the lamp": "נורות, לפי הסדר סביב הנברשת",
+  "Name": "שם",
+  "Show the lamp as a picture": "הצגת הנברשת כתמונה",
+  "Slider for the colour temperature": "מחוון לטמפרטורת הצבע",
+  "Off at the wall switch": "כבוי במתג הקיר",
+  "{0} off at the wall switch": "{0} כבויות במתג הקיר",
+  "{0} of {1}": "{0} מתוך {1}",
+  "All bulbs": "כל הנורות",
+  "Tap a bulb to control it on its own": "הקישו על נורה כדי לשלוט בה בנפרד",
+  "Brightness": "בהירות",
+  "Colour temperature": "טמפרטורת צבע",
+  "not available": "לא זמין"
+}

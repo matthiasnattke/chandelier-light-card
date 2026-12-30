@@ -1,0 +1,15 @@
+{
+  "Light group": "Gaismu grupa",
+  "Bulbs, in the order around the lamp": "Spuldzes secībā ap lustru",
+  "Name": "Nosaukums",
+  "Show the lamp as a picture": "Rādīt lustru kā attēlu",
+  "Slider for the colour temperature": "Krāsas temperatūras slīdnis",
+  "Off at the wall switch": "Izslēgts ar sienas slēdzi",
+  "{0} off at the wall switch": "{0} izslēgtas ar sienas slēdzi",
+  "{0} of {1}": "{0} no {1}",
+  "All bulbs": "Visas spuldzes",
+  "Tap a bulb to control it on its own": "Pieskarieties spuldzei, lai to vadītu atsevišķi",
+  "Brightness": "Spilgtums",
+  "Colour temperature": "Krāsas temperatūra",
+  "not available": "nav pieejams"
+}

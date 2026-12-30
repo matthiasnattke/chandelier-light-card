@@ -1,0 +1,15 @@
+{
+  "Light group": "Gruppo di luci",
+  "Bulbs, in the order around the lamp": "Lampadine, nell’ordine intorno al lampadario",
+  "Name": "Nome",
+  "Show the lamp as a picture": "Mostra il lampadario come immagine",
+  "Slider for the colour temperature": "Cursore per la temperatura colore",
+  "Off at the wall switch": "Spento all’interruttore a muro",
+  "{0} off at the wall switch": "{0} spente all’interruttore a muro",
+  "{0} of {1}": "{0} di {1}",
+  "All bulbs": "Tutte le lampadine",
+  "Tap a bulb to control it on its own": "Tocca una lampadina per controllarla da sola",
+  "Brightness": "Luminosità",
+  "Colour temperature": "Temperatura colore",
+  "not available": "non disponibile"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Chandelier Light Card",
+  "filename": "chandelier-light-card.js",
+  "render_readme": true,
+  "homeassistant": "2025.1.0"
+}

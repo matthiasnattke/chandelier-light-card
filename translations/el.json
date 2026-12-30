@@ -1,0 +1,15 @@
+{
+  "Light group": "Ομάδα φώτων",
+  "Bulbs, in the order around the lamp": "Λαμπτήρες, με τη σειρά γύρω από το φωτιστικό",
+  "Name": "Όνομα",
+  "Show the lamp as a picture": "Εμφάνιση του φωτιστικού ως εικόνας",
+  "Slider for the colour temperature": "Ρυθμιστικό θερμοκρασίας χρώματος",
+  "Off at the wall switch": "Κλειστό από τον διακόπτη τοίχου",
+  "{0} off at the wall switch": "{0} κλειστοί από τον διακόπτη τοίχου",
+  "{0} of {1}": "{0} από {1}",
+  "All bulbs": "Όλοι οι λαμπτήρες",
+  "Tap a bulb to control it on its own": "Πατήστε έναν λαμπτήρα για να τον ελέγξετε ξεχωριστά",
+  "Brightness": "Φωτεινότητα",
+  "Colour temperature": "Θερμοκρασία χρώματος",
+  "not available": "μη διαθέσιμο"
+}

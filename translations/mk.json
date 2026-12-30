@@ -1,0 +1,15 @@
+{
+  "Light group": "Група светла",
+  "Bulbs, in the order around the lamp": "Светилки, по ред околу лустерот",
+  "Name": "Име",
+  "Show the lamp as a picture": "Прикажи го лустерот како слика",
+  "Slider for the colour temperature": "Лизгач за температура на бојата",
+  "Off at the wall switch": "Исклучено на ѕидниот прекинувач",
+  "{0} off at the wall switch": "{0} исклучени на ѕидниот прекинувач",
+  "{0} of {1}": "{0} од {1}",
+  "All bulbs": "Сите светилки",
+  "Tap a bulb to control it on its own": "Допрете светилка за да ја контролирате одделно",
+  "Brightness": "Осветленост",
+  "Colour temperature": "Температура на бојата",
+  "not available": "недостапно"
+}

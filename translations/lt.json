@@ -1,0 +1,15 @@
+{
+  "Light group": "Šviestuvų grupė",
+  "Bulbs, in the order around the lamp": "Lemputės eilės tvarka aplink šviestuvą",
+  "Name": "Pavadinimas",
+  "Show the lamp as a picture": "Rodyti šviestuvą kaip paveikslėlį",
+  "Slider for the colour temperature": "Spalvos temperatūros slankiklis",
+  "Off at the wall switch": "Išjungta sieniniu jungikliu",
+  "{0} off at the wall switch": "{0} išjungta sieniniu jungikliu",
+  "{0} of {1}": "{0} iš {1}",
+  "All bulbs": "Visos lemputės",
+  "Tap a bulb to control it on its own": "Bakstelėkite lemputę, kad valdytumėte ją atskirai",
+  "Brightness": "Ryškumas",
+  "Colour temperature": "Spalvos temperatūra",
+  "not available": "nepasiekiamas"
+}

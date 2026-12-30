@@ -1,0 +1,15 @@
+{
+  "Light group": "กลุ่มไฟ",
+  "Bulbs, in the order around the lamp": "หลอดไฟ ตามลำดับรอบโคม",
+  "Name": "ชื่อ",
+  "Show the lamp as a picture": "แสดงโคมเป็นภาพ",
+  "Slider for the colour temperature": "แถบเลื่อนอุณหภูมิสี",
+  "Off at the wall switch": "ปิดที่สวิตช์ผนัง",
+  "{0} off at the wall switch": "{0} ดวงปิดที่สวิตช์ผนัง",
+  "{0} of {1}": "{0} จาก {1}",
+  "All bulbs": "หลอดไฟทั้งหมด",
+  "Tap a bulb to control it on its own": "แตะหลอดไฟเพื่อควบคุมแยกดวง",
+  "Brightness": "ความสว่าง",
+  "Colour temperature": "อุณหภูมิสี",
+  "not available": "ใช้งานไม่ได้"
+}

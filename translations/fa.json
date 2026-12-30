@@ -1,0 +1,15 @@
+{
+  "Light group": "گروه چراغ",
+  "Bulbs, in the order around the lamp": "لامپ‌ها به ترتیب دور لوستر",
+  "Name": "نام",
+  "Show the lamp as a picture": "نمایش لوستر به‌صورت تصویر",
+  "Slider for the colour temperature": "لغزنده دمای رنگ",
+  "Off at the wall switch": "خاموش از کلید دیواری",
+  "{0} off at the wall switch": "{0} خاموش از کلید دیواری",
+  "{0} of {1}": "{0} از {1}",
+  "All bulbs": "همه لامپ‌ها",
+  "Tap a bulb to control it on its own": "برای کنترل جداگانه روی یک لامپ بزنید",
+  "Brightness": "روشنایی",
+  "Colour temperature": "دمای رنگ",
+  "not available": "در دسترس نیست"
+}

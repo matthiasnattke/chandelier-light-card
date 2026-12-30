@@ -1,0 +1,15 @@
+{
+  "Light group": "Skupina světel",
+  "Bulbs, in the order around the lamp": "Žárovky v pořadí kolem lustru",
+  "Name": "Název",
+  "Show the lamp as a picture": "Zobrazit lustr jako obrázek",
+  "Slider for the colour temperature": "Posuvník teploty barev",
+  "Off at the wall switch": "Vypnuto vypínačem na zdi",
+  "{0} off at the wall switch": "{0} vypnuto vypínačem na zdi",
+  "{0} of {1}": "{0} z {1}",
+  "All bulbs": "Všechny žárovky",
+  "Tap a bulb to control it on its own": "Klepnutím na žárovku ji ovládáte samostatně",
+  "Brightness": "Jas",
+  "Colour temperature": "Teplota barev",
+  "not available": "nedostupný"
+}

@@ -1,0 +1,15 @@
+{
+  "Light group": "Argi-taldea",
+  "Bulbs, in the order around the lamp": "Bonbillak, lanparen inguruko ordenan",
+  "Name": "Izena",
+  "Show the lamp as a picture": "Erakutsi lanpara irudi gisa",
+  "Slider for the colour temperature": "Kolore-tenperaturaren graduatzailea",
+  "Off at the wall switch": "Hormako etengailuan itzalita",
+  "{0} off at the wall switch": "{0} hormako etengailuan itzalita",
+  "{0} of {1}": "{1}(e)tik {0}",
+  "All bulbs": "Bonbilla guztiak",
+  "Tap a bulb to control it on its own": "Ukitu bonbilla bat bakarka kontrolatzeko",
+  "Brightness": "Distira",
+  "Colour temperature": "Kolore-tenperatura",
+  "not available": "ez dago erabilgarri"
+}

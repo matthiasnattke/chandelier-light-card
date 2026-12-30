@@ -1,0 +1,15 @@
+{
+  "Light group": "Ljusgrupp",
+  "Bulbs, in the order around the lamp": "Lampor, i ordning runt kronan",
+  "Name": "Namn",
+  "Show the lamp as a picture": "Visa lampan som bild",
+  "Slider for the colour temperature": "Reglage för färgtemperatur",
+  "Off at the wall switch": "Av vid väggbrytaren",
+  "{0} off at the wall switch": "{0} av vid väggbrytaren",
+  "{0} of {1}": "{0} av {1}",
+  "All bulbs": "Alla lampor",
+  "Tap a bulb to control it on its own": "Tryck på en lampa för att styra den separat",
+  "Brightness": "Ljusstyrka",
+  "Colour temperature": "Färgtemperatur",
+  "not available": "inte tillgänglig"
+}

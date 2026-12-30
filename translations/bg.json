@@ -1,0 +1,15 @@
+{
+  "Light group": "Група лампи",
+  "Bulbs, in the order around the lamp": "Крушки по реда им около полилея",
+  "Name": "Име",
+  "Show the lamp as a picture": "Показване на полилея като картина",
+  "Slider for the colour temperature": "Плъзгач за цветната температура",
+  "Off at the wall switch": "Изключено от стенния ключ",
+  "{0} off at the wall switch": "{0} изключени от стенния ключ",
+  "{0} of {1}": "{0} от {1}",
+  "All bulbs": "Всички крушки",
+  "Tap a bulb to control it on its own": "Докоснете крушка, за да я управлявате отделно",
+  "Brightness": "Яркост",
+  "Colour temperature": "Цветна температура",
+  "not available": "недостъпно"
+}

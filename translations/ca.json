@@ -1,0 +1,15 @@
+{
+  "Light group": "Grup de llums",
+  "Bulbs, in the order around the lamp": "Bombetes, en l’ordre al voltant del llum",
+  "Name": "Nom",
+  "Show the lamp as a picture": "Mostra el llum com a imatge",
+  "Slider for the colour temperature": "Control lliscant de la temperatura de color",
+  "Off at the wall switch": "Apagat a l’interruptor de paret",
+  "{0} off at the wall switch": "{0} apagades a l’interruptor de paret",
+  "{0} of {1}": "{0} de {1}",
+  "All bulbs": "Totes les bombetes",
+  "Tap a bulb to control it on its own": "Toqueu una bombeta per controlar-la sola",
+  "Brightness": "Brillantor",
+  "Colour temperature": "Temperatura de color",
+  "not available": "no disponible"
+}

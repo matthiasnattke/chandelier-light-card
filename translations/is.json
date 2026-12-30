@@ -1,0 +1,15 @@
+{
+  "Light group": "Ljósahópur",
+  "Bulbs, in the order around the lamp": "Perur, í röð í kringum ljósið",
+  "Name": "Heiti",
+  "Show the lamp as a picture": "Sýna ljósið sem mynd",
+  "Slider for the colour temperature": "Sleði fyrir litahitastig",
+  "Off at the wall switch": "Slökkt á veggrofa",
+  "{0} off at the wall switch": "Slökkt á {0} með veggrofa",
+  "{0} of {1}": "{0} af {1}",
+  "All bulbs": "Allar perur",
+  "Tap a bulb to control it on its own": "Ýttu á peru til að stýra henni sérstaklega",
+  "Brightness": "Birtustig",
+  "Colour temperature": "Litahitastig",
+  "not available": "ekki tiltækt"
+}

@@ -1,0 +1,15 @@
+{
+  "Light group": "Grupi i dritave",
+  "Bulbs, in the order around the lamp": "Llambat, sipas radhës rreth llambadarit",
+  "Name": "Emri",
+  "Show the lamp as a picture": "Shfaq llambadarin si figurë",
+  "Slider for the colour temperature": "Rrëshqitës për temperaturën e ngjyrës",
+  "Off at the wall switch": "Fikur te çelësi i murit",
+  "{0} off at the wall switch": "{0} të fikura te çelësi i murit",
+  "{0} of {1}": "{0} nga {1}",
+  "All bulbs": "Të gjitha llambat",
+  "Tap a bulb to control it on its own": "Prekni një llambë për ta kontrolluar veçmas",
+  "Brightness": "Ndriçimi",
+  "Colour temperature": "Temperatura e ngjyrës",
+  "not available": "i padisponueshëm"
+}

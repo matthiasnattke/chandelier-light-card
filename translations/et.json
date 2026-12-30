@@ -1,0 +1,15 @@
+{
+  "Light group": "Valgustirühm",
+  "Bulbs, in the order around the lamp": "Pirnid järjekorras ümber lambi",
+  "Name": "Nimi",
+  "Show the lamp as a picture": "Näita lampi pildina",
+  "Slider for the colour temperature": "Värvustemperatuuri liugur",
+  "Off at the wall switch": "Seinalülitist väljas",
+  "{0} off at the wall switch": "{0} seinalülitist väljas",
+  "{0} of {1}": "{0} / {1}",
+  "All bulbs": "Kõik pirnid",
+  "Tap a bulb to control it on its own": "Puuduta pirni, et seda eraldi juhtida",
+  "Brightness": "Heledus",
+  "Colour temperature": "Värvustemperatuur",
+  "not available": "pole saadaval"
+}

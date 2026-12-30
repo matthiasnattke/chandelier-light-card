@@ -1,0 +1,15 @@
+{
+  "Light group": "燈光群組",
+  "Bulbs, in the order around the lamp": "燈泡(依燈具周圍的順序)",
+  "Name": "名稱",
+  "Show the lamp as a picture": "以圖片顯示燈具",
+  "Slider for the colour temperature": "色溫滑桿",
+  "Off at the wall switch": "已在牆壁開關處關閉",
+  "{0} off at the wall switch": "{0} 個在牆壁開關處關閉",
+  "{0} of {1}": "{0}/{1}",
+  "All bulbs": "所有燈泡",
+  "Tap a bulb to control it on its own": "點按某個燈泡即可單獨控制",
+  "Brightness": "亮度",
+  "Colour temperature": "色溫",
+  "not available": "無法使用"
+}
