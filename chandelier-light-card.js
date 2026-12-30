@@ -1,6 +1,6 @@
 /* Chandelier Light Card – a lamp with several bulbs, each one tappable, that notices when the wall switch is off.
    All Home Assistant languages, follows the user's language.  MIT License – see LICENSE */
-const CLC_VERSION = '1.0.0';
+const CLC_VERSION = '1.1.0';
 // English and German are built in. All other languages of Home Assistant are in chandelier-light-card-lang.js (made from translations/*.json) and are loaded when needed.
 const CLC_ALIAS = { 'es-419': 'es', gsw: 'de', nn: 'nb', no: 'nb' };
 const CLC_CODES = ['af', 'ar', 'bg', 'bn', 'bs', 'ca', 'cs', 'cy', 'da', 'el', 'eo', 'es', 'et', 'eu', 'fa', 'fi', 'fr', 'fy', 'ga', 'gl', 'he', 'hi', 'hr', 'hu', 'hy', 'id', 'is', 'it', 'ja', 'ka', 'ko', 'lb', 'lt', 'lv', 'mk', 'ml', 'ms', 'nb', 'nl', 'pl', 'pt', 'pt-BR', 'ro', 'ru', 'sk', 'sl', 'sq', 'sr', 'sr-Latn', 'sv', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh-Hans', 'zh-Hant'];
@@ -183,6 +183,6 @@ ${sl('b', I.on ? I.bri : 1, 1, 100, 1, T.bri, '', dead)}${c.temp !== false && I.
 }
 if (!customElements.get('chandelier-light-card')) customElements.define('chandelier-light-card', ChandelierLightCard);
 window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === 'chandelier-light-card')) window.customCards.push({ type: 'chandelier-light-card', name: 'Chandelier Light Card', description: 'A lamp with several bulbs, each one tappable, that notices when the wall switch is off', preview: true, documentationURL: 'https://github.com/matthiasnattke/chandelier-light-card' });
+if (!window.customCards.some((c) => c.type === 'chandelier-light-card')) window.customCards.push({ type: 'chandelier-light-card', name: 'Chandelier Light Card', description: 'A lamp with several bulbs, each one tappable, that notices when the wall switch is off', preview: true, documentationURL: 'https://github.com/matthiasnattke/chandelier-light-card', getEntitySuggestion: (h, id) => (id.startsWith('light.') && clcBulbs(h, id).length > 2 ? { config: { type: 'custom:chandelier-light-card', entity: id } } : null) });
 console.info(`%c CHANDELIER-LIGHT-CARD %c ${CLC_VERSION} `, 'color:#fff;background:#8a6d1f;font-weight:700', 'color:#8a6d1f;background:#fff');
 { const el = document.querySelector('home-assistant'); if (el && el.hass) CLC_LANG(el.hass); }
